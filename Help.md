@@ -1,5 +1,3 @@
-## Help
-
 The app simulates standard AllJoyn light bulbs. Use this for testing your AllJoyn apps. The app itself doesn't "do" anything besides showing the state of the virtual bulbs. You will need to use an AllJoyn Lighting client to change the state.
 
 Read more about AllJoyn on Windows here: https://ms-iot.github.io/content/en-US/win10/AllJoyn.htm
